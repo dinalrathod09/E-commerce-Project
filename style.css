@@ -1,0 +1,525 @@
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f3ebd7;
+  padding: 40px;
+}
+
+.necklace-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 19px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.necklace-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+/*.necklace-item {
+  background-color: #f3ebd7;
+  padding: 20px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 16px;
+  position: relative;
+  transition: transform 0.3s;  
+}*/
+
+.necklace-item:hover {
+  transform: translateY(-9px);
+}
+.image-container {
+  position: relative;
+  overflow: hidden; 
+}
+
+.image-container img {
+  width:  50%;
+  border-radius: 10px;
+  display: block;
+}
+
+.hover-buttons {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hover-buttons button {
+  background: rgb(225, 219, 219);
+  color: rgb(12, 2, 2);
+  border: none;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.image-container:hover .hover-buttons {
+  opacity: 1;
+}
+
+.hover-buttons button:hover {
+  background-color: #d4af37;
+}
+.necklace-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.necklace-item p {
+  color: #888;
+  font-size: 15px;
+}
+.btn1{
+  align-items: center;
+  border: none;
+  justify-content: center;
+  display: block;
+  height: 50px;
+  width: 355px;
+  background-color: #37311c;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  color: #ebf3ea;
+  transition: background 0.3s ease;
+  margin: 0 auto;
+  font-size: large;
+}
+.btn1:hover {
+  background-color: #d4af37;
+}
+
+.btn:hover {
+  background-color: #58491c;
+}
+
+.product-container:hover .btn {
+  display: flex;
+}
+
+.necklace-item {
+width: 25%;
+}
+
+/* Earrings page*/
+ .earrings-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 19px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.earrings-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+
+.earrings-item:hover {
+  transform: translateY(-9px);
+}
+.image-container {
+  position: relative;
+  overflow: hidden; 
+}
+
+.image-container img {
+  width:  50%;
+  border-radius: 10px;
+  display: block;
+}
+
+.hover-buttons {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hover-buttons button {
+  background: rgb(225, 219, 219);
+  color: rgb(12, 2, 2);
+  border: none;
+  padding: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.image-container:hover .hover-buttons {
+  opacity: 1;
+}
+
+.hover-buttons button:hover {
+  background-color: #d4af37;
+}
+.earrings-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.earrings-item p {
+  color: #888;
+  font-size: 15px;
+}
+.btn1{
+  align-items: center;
+  border: none;
+  justify-content: center;
+  display: block;
+  height: 50px;
+  width: 355px;
+  background-color: #37311c;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  color: #ebf3ea;
+  transition: background 0.3s ease;
+  margin: 0 auto;
+  font-size: large;
+}
+.btn1:hover {
+  background-color: #d4af37;
+}
+
+.btn:hover {
+  background-color: #58491c;
+}
+
+.product-container:hover .btn {
+  display: flex;
+}
+
+.earrings-item {
+width: 25%;
+}
+
+
+
+/*Rigns page*/
+
+.rings-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 19px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.rings-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;  
+}
+.rings-item:hover {
+  transform: translateY(-9px);
+}
+.rings-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.rings-item p {
+  color: #888;
+  font-size: 15px;
+}
+.rings-item {
+width: 25%;
+}
+
+/*Bracletes page*/
+
+
+.bracelets-section h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 19px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.bracelets-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+.bracelets-item:hover {
+  transform: translateY(-9px);
+}
+
+.image-container {
+  position: relative;
+  overflow: hidden;  
+}
+
+.image-container img {
+  width:  100%;
+  border-radius: 10px;
+  display: block; 
+}
+
+.hover-buttons {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hover-buttons button {
+  background: rgb(225, 219, 219);
+  color: rgb(12, 2, 2);
+  border: none;
+  padding: 40px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.image-container:hover .hover-buttons {
+  opacity: 1;
+}
+
+.hover-buttons button:hover {
+  background-color: #e0c672;
+}
+.bracelets-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.bracelets-item p {
+  color: #888;
+  font-size: 15px;
+}
+.btn1{
+  align-items: center;
+  border: none;
+  justify-content: center;
+  display: block;
+  height: 40px;
+  width: 400px;
+  background-color: #37311c;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+  color: #ebf3ea;
+  transition: background 0.3s ease;
+  margin: 0 auto;
+  font-size: large;
+}
+.btn1:hover {
+  background-color: #d4af37;
+}
+
+.btn:hover {
+  background-color: #58491c;
+}
+
+.product-container:hover .btn {
+  display: flex;
+}
+
+.bracelets-item {
+width: 25%;
+}
+
+.price {
+  color: rgb(112, 116, 57);
+  display: flex;
+  justify-content: center;  /* Horizontal */
+  align-items: center;      /* Vertical */
+  height: 1vh;  
+}
+.about {
+  display: flex;
+  justify-content: center;  /* Horizontal */
+  align-items: center;      /* Vertical */
+  height: 1vh; 
+}
+
+
+
+
+
+
+body.login-page {
+  background-color: #f9f9f9;
+  background-image: none;
+}
+
+
+
+.login-modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-attachment:fixed;
+}
+
+.login-container {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    width: 400px;
+    position: relative;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background: transparent;
+}
+
+input:focus {
+    outline: none;
+    border-bottom: 1px solid #000;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn.gold {
+    background-color: #b18b4b;
+    color: white;
+}
+
+.btn.google {
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #ccc;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+.error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.close-button {
+  position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+  
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Popup box */
+.popup-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+    position: relative;
+}
+
+/* Close button */
+.close-btn {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Login button */
+.login-btn {
+    background: #b68d40;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.login-btn:hover {
+    background: #a07c38;
+}
